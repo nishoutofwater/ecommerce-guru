@@ -18,8 +18,8 @@ Can a shopper tell what it is, who it's for, and why it's better?
 | Component | Check |
 |---|---|
 | Attitude | Benefit-led headline, clear outcome, quality imagery/video, specs, comparison |
-| Norms | Review count and recency, UGC, ratings near price, endorsements relevant to the segment |
-| Perceived control | Price incl. shipping visible early, delivery date, returns, guarantee, payment options, size/usage guidance, support access, guest checkout |
+| Norms | Review count and recency, UGC, ratings near price, endorsements relevant to the segment. Are negative reviews published on the same terms as positive ones? (FTC SHEIN settlement, Nov 2026.) |
+| Perceived control | Price incl. shipping visible early, delivery date that matches real carrier performance, returns, a clear path for "delivered but not received" claims, guarantee, payment options, size/usage guidance, support access, guest checkout |
 
 Mark weakest component first.
 
