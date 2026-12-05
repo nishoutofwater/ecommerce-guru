@@ -27,7 +27,7 @@ For each stage (Plan, Reach, Act, Convert, Engage):
 Match the leak to the lever:
 | Leak | Likely Racecar lever |
 |---|---|
-| Low Reach | Kickstarts (early) or engine investment (SEO content, paid, referrals) |
+| Low Reach | Kickstarts (early) or engine investment (SEO via `seo.md`, organic social and creators via `social-media.md`, paid, referrals) |
 | Low Act / Convert | Lubricants: conversion (see `conversion-audit.md`) |
 | Low Engage | Lubricants: retention (see `lifecycle-and-retention.md`) |
 | CAC rising | Second engine (SEO, virality, affiliates) |

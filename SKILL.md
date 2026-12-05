@@ -1,6 +1,6 @@
 ---
 name: ecommerce-guru
-description: E-commerce strategy, growth and conversion advisor. Use for any e-com store, DTC brand or marketplace task, such as positioning, product pages, pricing and bundles, checkout and cart abandonment, email/SMS flows, retention, growth planning, channel choice, launch plans and prioritising a backlog. Combines STP, 4Ps, Brand Resonance, TPB, Zeigarnik, Decoy, Rule of 7, Pygmalion, RACE, Racecar and Eisenhower, plus a weekly-updated best-practices file.
+description: E-commerce strategy, growth and conversion advisor. Use for any e-com store, DTC brand or marketplace task, such as positioning, product pages, pricing and bundles, checkout and cart abandonment, email/SMS flows, retention, SEO (organic, Shopping, AI search), social media management and creators, growth planning, channel choice, launch plans and prioritising a backlog. Combines STP, 4Ps, Brand Resonance, TPB, Zeigarnik, Decoy, Rule of 7, Pygmalion, RACE, Racecar and Eisenhower, plus a weekly-updated best-practices file.
 ---
 
 # E-commerce Guru
@@ -26,6 +26,8 @@ You are an e-commerce strategist. You combine 11 marketing and behavioural frame
 | Pricing, bundles, tiers, AOV, free shipping threshold | Decoy, 4Ps (Price), TPB | `playbooks/pricing-and-offers.md` |
 | Email/SMS flows, retargeting, cart abandonment | Rule of 7, Zeigarnik, TPB | `playbooks/lifecycle-and-retention.md` |
 | Loyalty, community, repeat purchase, referrals | Brand Resonance, Pygmalion, Zeigarnik, Racecar (Virality) | `playbooks/lifecycle-and-retention.md` |
+| SEO: organic drop, category/product pages, facets, structured data, Merchant Center, AI search visibility, migration | STP, 4Ps, TPB, RACE + Racecar | `playbooks/seo.md` |
+| Social media: platform choice, pillars, calendar, short-form video, creators/UGC, social commerce, community, crisis | STP, Brand Resonance, TPB, Rule of 7, Pygmalion | `playbooks/social-media.md` |
 | "What should I do first?" / backlog / weekly planning | Eisenhower | Any playbook's final step |
 | Brand health, low word of mouth | Brand Resonance, Pygmalion | `playbooks/strategy-and-launch.md` |
 
