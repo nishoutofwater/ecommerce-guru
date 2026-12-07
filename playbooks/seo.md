@@ -62,6 +62,7 @@ Check `best-practices/current.md` first for core updates, Search Console changes
 - [ ] Search Console's generative AI setting is a deliberate choice on every property.
 - [ ] For Google, the fundamentals are the AI work: indexable, snippet-eligible pages, original content, clean duplicates, complete Merchant Center feed and Business Profile. No llms.txt, content chunking or "AI rewrite" projects aimed at Google.
 - [ ] For other agents and AI search (ChatGPT, Perplexity, Copilot): robots.txt and bot protection allow the search and user-triggered crawlers you want, and price, stock, shipping and returns are readable without JavaScript. See the agentic commerce entries in `best-practices/current.md`.
+- [ ] CDN, WAF and bot-detection rules let verified Google-Agent and signed ChatGPT agent requests through by deliberate choice, and that rule runs before generic bot challenges.
 - [ ] Facts match everywhere: price, stock, returns and shipping agree across site, feed, marketplaces and Business Profile (Brand Resonance: salience and credibility).
 - [ ] Check visibility by asking the main AI tools category questions your segment would ask, and record what they cite.
 
@@ -84,6 +85,7 @@ Check `best-practices/current.md` first for core updates, Search Console changes
 - [ ] Search Console: Performance by page type, Page indexing, and the generative AI report.
 - [ ] Bing Webmaster Tools AI Performance for Copilot citations.
 - [ ] Organic revenue and conversion by landing page type from back-end orders. Annotate core updates and site changes.
+- [ ] Follow the Google Search Status Dashboard (RSS) for preannounced and live updates. After a core update, wait at least one full week past completion before comparing traffic. If a loss looks wrong, send feedback through Search Console's Submit Feedback with affected queries and URLs; it informs Google in aggregate and does not change individual rankings.
 
 ### 12. Eisenhower
 - **Do now:** indexing blockers, wrong price or stock in markup or feed, accidental AI opt-out, broken redirects, back-button hijacking.
