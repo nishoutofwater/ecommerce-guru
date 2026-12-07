@@ -33,6 +33,7 @@ Free shipping threshold bar, "add X to unlock".
 
 ### 6. Promotion policy
 Discount frequency and depth. Avoid training customers to wait. Check local rules on reference pricing. Urgency and scarcity claims must be true; the EU Digital Fairness Act proposal targets false "nearly sold out" claims and trial-to-paid traps, and the UK CMA has fined retailers for fake countdown deadlines and pre-ticked paid extras. Keep dates out of Merchant Center promotion titles; use the date fields.
+Price accuracy: the price in ads, feeds, product pages, app, cart, checkout and (for stores with locations) the till must match. A "prices may vary" disclaimer does not cure a mismatch; FTC price-accuracy cases treat website and app prices as advertising. Write a price-adjustment policy and check after every price rule or promotion change.
 
 ### 7. Test plan and Eisenhower
 Define tests (metric: conversion, AOV and margin together).
