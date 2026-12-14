@@ -82,7 +82,8 @@ Check `best-practices/current.md` first for core updates, Search Console changes
 - [ ] Expect movement for weeks. Do not launch in peak season.
 
 ### 11. Measure (RACE)
-- [ ] Search Console: Performance by page type, Page indexing, and the generative AI report.
+- [ ] Search Console: Performance by page type, Page indexing, and the generative AI report. For dashboards, pull the API's `generativeAi` scope by page (data from 18 May 2026).
+- [ ] Keep spam update dates and core update dates separate in annotations; diagnose a spam update drop against the spam policies.
 - [ ] Bing Webmaster Tools AI Performance for Copilot citations.
 - [ ] Organic revenue and conversion by landing page type from back-end orders. Annotate core updates and site changes.
 - [ ] Follow the Google Search Status Dashboard (RSS) for preannounced and live updates. After a core update, wait at least one full week past completion before comparing traffic. If a loss looks wrong, send feedback through Search Console's Submit Feedback with affected queries and URLs; it informs Google in aggregate and does not change individual rankings.
