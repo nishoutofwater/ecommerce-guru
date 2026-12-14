@@ -38,6 +38,7 @@ Check `best-practices/current.md` for platform changes, disclosure rules and com
 ### 4. Short-form video
 - [ ] Make video natively per platform. No other platform's watermark; Instagram excludes watermarked content from recommendations.
 - [ ] Keep it original. Reposting others' content without material changes can cost recommendation eligibility on Instagram.
+- [ ] Label realistic AI-generated or AI-edited images and video. Since December 2026 Instagram withholds unlabelled realistic AI content from recommendations, and Facebook may cut reach for unlabelled AI-generated Pages.
 - [ ] Hook in the first seconds, on-screen text readable on mute, captions on.
 - [ ] Brief for the signals the platform has named (Instagram: watch time, likes, sends; TikTok: finishing longer videos). Treat any specific threshold as a hypothesis.
 - [ ] Use Instagram Trial Reels to test hooks and angles with non-followers before sharing to followers.

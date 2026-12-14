@@ -29,6 +29,7 @@ Mark weakest component first.
 - Abandonment flows (cart, browse, checkout) live and timely?
 - Free shipping progress bar
 - Countdown timers and urgency banners: is each tied to a real end date and stock level? Any pre-ticked paid add-ons? (UK CMA fines in 2026; see `best-practices/current.md`.)
+- EU sales: is there a "withdraw from contract" function with a confirm step and an automatic timestamped confirmation email (required since 19 June 2026)?
 
 ### 4. Decoy and offer scan
 - Are bundle or tier options present? Is one clearly the target?
