@@ -86,7 +86,7 @@ Check `best-practices/current.md` first for core updates, Search Console changes
 - [ ] Keep spam update dates and core update dates separate in annotations; diagnose a spam update drop against the spam policies.
 - [ ] Bing Webmaster Tools AI Performance for Copilot citations.
 - [ ] Organic revenue and conversion by landing page type from back-end orders. Annotate core updates and site changes.
-- [ ] Follow the Google Search Status Dashboard (RSS) for preannounced and live updates. After a core update, wait at least one full week past completion before comparing traffic. If a loss looks wrong, send feedback through Search Console's Submit Feedback with affected queries and URLs; it informs Google in aggregate and does not change individual rankings.
+- [ ] Follow the Google Search Status Dashboard (RSS) for preannounced and live updates, but do not rely on it alone: the December 2026 core update started on 2 December and was only announced on 16 December. Keep weekly rank checks on key category pages and back-date annotations when Google confirms a start. Updates can overlap (the December 2026 spam update ran inside the core update window). After a core update, wait at least one full week past completion before comparing traffic. If a loss looks wrong, send feedback through Search Console's Submit Feedback with affected queries and URLs; it informs Google in aggregate and does not change individual rankings.
 
 ### 12. Eisenhower
 - **Do now:** indexing blockers, wrong price or stock in markup or feed, accidental AI opt-out, broken redirects, back-button hijacking.

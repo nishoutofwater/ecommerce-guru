@@ -36,7 +36,7 @@ Mark weakest component first.
 - Is the free shipping threshold set to lift AOV realistically?
 
 ### 5. Technical and current-practice checks
-Check `best-practices/current.md` for page speed, mobile UX, accessibility, payment methods and checkout norms. Include AI agent checkout: confirm bot protection and fraud rules do not silently block verified shopping agents (such as ChatGPT Wallet or Shopify agentic checkout) unless that is a deliberate choice.
+Check `best-practices/current.md` for page speed, mobile UX, accessibility, payment methods and checkout norms. An accessibility overlay or widget is not evidence of WCAG compliance (FTC accessiBe case); audit the templates and checkout directly. With Global Privacy Control on in a test browser, confirm ad pixels and server-side events do not fire (eight states and CalPrivacy are running a GPC sweep from Dec 2026). Check that order confirmation emails still send after any SMTP or app change. Include AI agent checkout: confirm bot protection and fraud rules do not silently block verified shopping agents (such as ChatGPT Wallet or Shopify agentic checkout) unless that is a deliberate choice.
 
 ### 6. Eisenhower
 Prioritise fixes. Pair each with a test or metric.
