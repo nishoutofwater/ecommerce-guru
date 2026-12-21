@@ -14,8 +14,13 @@ Run every week by a scheduled Claude task. Output is a pull request; nothing mer
    - Accessibility and privacy law affecting stores
    - Platforms: Shopify, WooCommerce, BigCommerce, payments and checkout
    - Conversion and retention research with real data
+   - B2B and lead gen: LinkedIn and Microsoft Ads changes, B2B email and cold outreach rules, CRM and lead-form platforms
+   - SaaS and apps: app store policy and fees (Apple App Store, Google Play), subscription and auto-renewal rules, trial-to-paid practices
+   - Services and local: Google Business Profile and local search, review platform policies, booking and local ads
+   - Startups and funding: rules on advertising fundraises and investor communications (for example SEC, FCA), only where they touch marketing
+   The file covers e-commerce, B2B and lead gen, SaaS and apps, services and local businesses, and startups. Put each entry under the section that fits and say which business types it affects.
 3. Prefer primary sources (platform docs and blogs, regulators, courts). Mark vendor sources `[vendor]`.
-4. If a change affects `playbooks/seo.md` or `playbooks/social-media.md` (or any other playbook), edit that file too.
+4. If a change affects any playbook (including `playbooks/think-create-build-grow.md` and `playbooks/business-models.md`), edit that file too.
 5. For each real change: add a dated entry under the right section with source link, an **Action** line, and a **Framework link**.
 6. Update an existing entry if it changed; do not duplicate.
 7. Move entries older than 6 months that are no longer current to `archive.md`.

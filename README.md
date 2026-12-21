@@ -1,21 +1,29 @@
-# E-commerce Guru
+# Growth Marketing Agent
 
-A Claude skill that combines 11 marketing and behavioural frameworks with weekly-updated e-commerce best practice.
+A Claude skill for growing any company: e-commerce, B2B and lead gen, SaaS and apps, services and local businesses, and startups raising funding. Every engagement runs through Think, Create, Build, Grow, one step at a time: research first, ask only for what is missing, assume nothing, and link sources. It combines 11 marketing and behavioural frameworks with weekly-updated best practice.
+
+## The process
+1. **Think:** where is the company today? (business, customer, market, current performance, diagnosis)
+2. **Create:** what will we do about it? (company, business, brand, marketing and conversion decisions)
+3. **Build:** make what we decided (platforms, brand assets, content, AI workflows, final checks)
+4. **Grow:** launch, measure, improve, repeat (weekly checks, monthly review, scale or stop every 2 weeks)
+
+See `playbooks/think-create-build-grow.md`.
 
 ## Frameworks
 Theory of Planned Behavior, Brand Resonance Pyramid, Zeigarnik Effect, 4Ps, Pygmalion Effect, Rule of 7, Eisenhower Matrix, STP, Decoy Effect, RACE, Racecar Growth Framework.
 
 ## Structure
 ```
-SKILL.md               Router: when to use which framework
-frameworks/            One file per framework, e-com applied
-playbooks/             Combined workflows (launch, growth, conversion, pricing, retention, SEO, social media)
+SKILL.md               Entry point: the process, routing and guardrails
+frameworks/            One file per framework (examples are e-commerce; ideas apply to all types)
+playbooks/             The process, business models, and workflows (launch, growth, conversion, pricing, retention, SEO, social media)
 templates/             Output formats
 best-practices/        Weekly-updated, dated, sourced notes
 ```
 
 ## Using it
-- **Claude Code:** clone into `~/.claude/skills/ecommerce-guru`
+- **Claude Code:** clone into `~/.claude/skills/growth-marketing-agent`
 - **Claude app:** zip the folder and upload it as a skill
 
 ## Updates
