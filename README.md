@@ -9,7 +9,7 @@ Theory of Planned Behavior, Brand Resonance Pyramid, Zeigarnik Effect, 4Ps, Pygm
 ```
 SKILL.md               Router: when to use which framework
 frameworks/            One file per framework, e-com applied
-playbooks/             Combined workflows (launch, growth, conversion, pricing, retention, SEO, social media)
+playbooks/             Combined workflows (Think, Create, Build, Grow engagements; launch, growth, conversion, pricing, retention, SEO, social media)
 templates/             Output formats
 best-practices/        Weekly-updated, dated, sourced notes
 ```
