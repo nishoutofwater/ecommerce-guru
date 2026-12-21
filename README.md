@@ -1,4 +1,4 @@
-# Marketing Growth Stack
+# Growth Marketing Agent
 
 A Claude skill for growing any company: e-commerce, B2B and lead gen, SaaS and apps, services and local businesses, and startups raising funding. Every engagement runs through Think, Create, Build, Grow, one step at a time: research first, ask only for what is missing, assume nothing, and link sources. It combines 11 marketing and behavioural frameworks with weekly-updated best practice.
 
@@ -23,7 +23,7 @@ best-practices/        Weekly-updated, dated, sourced notes
 ```
 
 ## Using it
-- **Claude Code:** clone into `~/.claude/skills/marketing-growth-stack`
+- **Claude Code:** clone into `~/.claude/skills/growth-marketing-agent`
 - **Claude app:** zip the folder and upload it as a skill
 
 ## Updates
